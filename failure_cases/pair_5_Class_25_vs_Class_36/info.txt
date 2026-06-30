@@ -1,0 +1,3 @@
+True Class: 25 - Class_25
+Predicted Class: 36 - Class_36
+Number of misclassifications: 19

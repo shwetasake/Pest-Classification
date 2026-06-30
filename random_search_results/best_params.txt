@@ -1,0 +1,2 @@
+{'base_lr': 4.65412725034103e-05, 'batch_size': 16, 'triplet_margin': 0.13913398286007897, 'label_smoothing': 0.1, 'dropout_rate': 0.22350977273000827, 'weight_decay': 0.0042948706764252146}
+Best val acc: 0.7331

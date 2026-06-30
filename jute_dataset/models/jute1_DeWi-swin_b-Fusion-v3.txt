@@ -1,0 +1,72 @@
+
+--- Run 3 (arch_v3) start | swin_b | 17 classes | gate_ent_coef=0.01 ---
+
+--- Run 3 (arch_v3) start | swin_b | 17 classes | gate_ent_coef=0.01 ---
+
+--- Run 3 (arch_v3) start | swin_b | 17 classes | gate_ent_coef=0.01 ---
+
+--- Run 3 (arch_v3) start | swin_b | 17 classes | gate_ent_coef=0.01 ---
+
+--- Run start | swin_b | 17 classes | gate_ent_coef=0.01 ---
+
+--- Run start | swin_b | 17 classes | gate_ent_coef=0.01 ---
+
+--- Run start | swin_b | 17 classes | gate_ent_coef=0.01 ---
+
+--- Run start | swin_b | 17 classes | gate_ent_coef=0.01 ---
+Epoch 1: Loss 2.6894 | Val 0.5918 | Tri 0.2169 | GateEnt 0.360
+Epoch 2: Loss 2.1876 | Val 0.9517 | Tri 0.1155 | GateEnt 0.157
+Epoch 3: Loss 1.8907 | Val 0.9957 | Tri 0.0290 | GateEnt 0.011
+Epoch 4: Loss 1.8255 | Val 0.9976 | Tri 0.0048 | GateEnt 0.012
+Epoch 5: Loss 1.8068 | Val 0.9986 | Tri 0.0044 | GateEnt 0.029
+Epoch 6: Loss 1.8082 | Val 0.9971 | Tri 0.0016 | GateEnt 0.124
+Epoch 7: Loss 1.7999 | Val 0.9966 | Tri 0.0007 | GateEnt 0.289
+Epoch 8: Loss 1.7751 | Val 0.9971 | Tri 0.0015 | GateEnt 0.542
+Epoch 9: Loss 1.7822 | Val 0.9981 | Tri 0.0001 | GateEnt 0.589
+Epoch 10: Loss 1.7691 | Val 0.9957 | Tri 0.0020 | GateEnt 0.645
+Epoch 11: Loss 1.7595 | Val 0.9986 | Tri 0.0017 | GateEnt 0.653
+Epoch 12: Loss 1.7371 | Val 0.9990 | Tri 0.0015 | GateEnt 0.665
+Epoch 13: Loss 1.7155 | Val 0.9995 | Tri 0.0020 | GateEnt 0.673
+Epoch 14: Loss 1.6878 | Val 0.9981 | Tri 0.0005 | GateEnt 0.666
+Epoch 15: Loss 1.6687 | Val 0.9976 | Tri 0.0021 | GateEnt 0.672
+Epoch 16: Loss 1.6414 | Val 0.9995 | Tri 0.0000 | GateEnt 0.671
+Epoch 17: Loss 1.6162 | Val 0.9990 | Tri 0.0004 | GateEnt 0.671
+Epoch 18: Loss 1.6103 | Val 0.9995 | Tri 0.0000 | GateEnt 0.675
+Epoch 19: Loss 1.5853 | Val 0.9995 | Tri 0.0003 | GateEnt 0.674
+Epoch 20: Loss 1.5636 | Val 0.9976 | Tri 0.0058 | GateEnt 0.678
+Epoch 21: Loss 1.5655 | Val 0.9986 | Tri 0.0002 | GateEnt 0.674
+Epoch 22: Loss 1.5544 | Val 0.9986 | Tri 0.0000 | GateEnt 0.678
+Epoch 1: Loss 2.6729 | Val 0.6295 | Tri 0.2059 | GateEnt 0.356
+Epoch 2: Loss 2.1732 | Val 0.9556 | Tri 0.0945 | GateEnt 0.157
+Epoch 3: Loss 1.8764 | Val 0.9918 | Tri 0.0239 | GateEnt 0.009
+Epoch 4: Loss 1.8333 | Val 0.9952 | Tri 0.0060 | GateEnt 0.008
+Epoch 5: Loss 1.8183 | Val 0.9971 | Tri 0.0048 | GateEnt 0.014
+Epoch 6: Loss 1.8088 | Val 0.9986 | Tri 0.0033 | GateEnt 0.031
+Epoch 7: Loss 1.7973 | Val 0.9981 | Tri 0.0011 | GateEnt 0.101
+Epoch 8: Loss 1.7917 | Val 0.9961 | Tri 0.0006 | GateEnt 0.329
+Epoch 9: Loss 1.7704 | Val 0.9976 | Tri 0.0001 | GateEnt 0.596
+Epoch 10: Loss 1.7630 | Val 0.9990 | Tri 0.0014 | GateEnt 0.651
+Epoch 11: Loss 1.7557 | Val 0.9947 | Tri 0.0010 | GateEnt 0.666
+Epoch 12: Loss 1.7440 | Val 0.9981 | Tri 0.0033 | GateEnt 0.669
+Epoch 13: Loss 1.6949 | Val 0.9990 | Tri 0.0000 | GateEnt 0.670
+Epoch 14: Loss 1.6761 | Val 0.9971 | Tri 0.0004 | GateEnt 0.672
+Epoch 15: Loss 1.6576 | Val 0.9976 | Tri 0.0003 | GateEnt 0.671
+Epoch 16: Loss 1.6487 | Val 0.9957 | Tri 0.0007 | GateEnt 0.673
+Epoch 1: Loss 2.6824 | Val 0.6646 | Tri 0.1978 | GateEnt 0.237
+Epoch 2: Loss 2.1435 | Val 0.9681 | Tri 0.0975 | GateEnt 0.144
+Epoch 3: Loss 1.8769 | Val 0.9932 | Tri 0.0241 | GateEnt 0.033
+Epoch 4: Loss 1.8301 | Val 0.9942 | Tri 0.0084 | GateEnt 0.055
+Epoch 5: Loss 1.8025 | Val 0.9947 | Tri 0.0029 | GateEnt 0.166
+Epoch 6: Loss 1.7949 | Val 0.9966 | Tri 0.0033 | GateEnt 0.299
+Epoch 7: Loss 1.7841 | Val 0.9976 | Tri 0.0002 | GateEnt 0.433
+Epoch 8: Loss 1.7734 | Val 0.9981 | Tri 0.0004 | GateEnt 0.462
+Epoch 9: Loss 1.7785 | Val 0.9966 | Tri 0.0001 | GateEnt 0.491
+Epoch 10: Loss 1.7763 | Val 0.9961 | Tri 0.0006 | GateEnt 0.600
+Epoch 11: Loss 1.7619 | Val 0.9986 | Tri 0.0010 | GateEnt 0.648
+Epoch 12: Loss 1.7275 | Val 0.9986 | Tri 0.0008 | GateEnt 0.660
+Epoch 13: Loss 1.6892 | Val 0.9986 | Tri 0.0000 | GateEnt 0.668
+Epoch 14: Loss 1.6921 | Val 0.9961 | Tri 0.0026 | GateEnt 0.668
+Epoch 15: Loss 1.6588 | Val 0.9986 | Tri 0.0002 | GateEnt 0.669
+Epoch 16: Loss 1.6339 | Val 0.9966 | Tri 0.0003 | GateEnt 0.670
+Epoch 17: Loss 1.6191 | Val 0.9990 | Tri 0.0001 | GateEnt 0.668
+Epoch 18: Loss 1.6089 | Val 0.9971 | Tri 0.0001 | GateEnt 0.670

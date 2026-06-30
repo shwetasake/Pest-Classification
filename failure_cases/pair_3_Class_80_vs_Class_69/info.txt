@@ -1,0 +1,3 @@
+True Class: 80 - Class_80
+Predicted Class: 69 - Class_69
+Number of misclassifications: 22

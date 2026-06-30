@@ -1,0 +1,49 @@
+{
+  "total_misclassified": 1696,
+  "unique_pairs": 722,
+  "hard_neg_pairs": 266,
+  "top_pairs": [
+    {
+      "true": 49,
+      "true_name": "49",
+      "pred": 48,
+      "pred_name": "48",
+      "count": 23
+    },
+    {
+      "true": 35,
+      "true_name": "35",
+      "pred": 34,
+      "pred_name": "34",
+      "count": 22
+    },
+    {
+      "true": 80,
+      "true_name": "80",
+      "pred": 69,
+      "pred_name": "69",
+      "count": 22
+    },
+    {
+      "true": 12,
+      "true_name": "12",
+      "pred": 13,
+      "pred_name": "13",
+      "count": 19
+    },
+    {
+      "true": 25,
+      "true_name": "25",
+      "pred": 36,
+      "pred_name": "36",
+      "count": 19
+    },
+    {
+      "true": 4,
+      "true_name": "4",
+      "pred": 68,
+      "pred_name": "68",
+      "count": 18
+    }
+  ]
+}

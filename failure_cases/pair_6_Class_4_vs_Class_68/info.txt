@@ -1,0 +1,3 @@
+True Class: 4 - Class_4
+Predicted Class: 68 - Class_68
+Number of misclassifications: 18

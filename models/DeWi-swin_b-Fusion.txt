@@ -1,0 +1,155 @@
+
+--- New Run (swin_b, 102 classes) ---
+Epoch 1: Loss 10.5077 | Val Acc 0.1899
+Epoch 2: Loss 8.9022 | Val Acc 0.5424
+Epoch 3: Loss 7.4273 | Val Acc 0.5840
+Epoch 4: Loss 6.8937 | Val Acc 0.6284
+Epoch 5: Loss 6.5821 | Val Acc 0.6433
+Epoch 6: Loss 6.4223 | Val Acc 0.6409
+Epoch 7: Loss 6.2931 | Val Acc 0.6517
+Epoch 8: Loss 6.1880 | Val Acc 0.6747
+Epoch 9: Loss 6.1130 | Val Acc 0.6981
+Epoch 10: Loss 6.0511 | Val Acc 0.6713
+Epoch 11: Loss 5.4056 | Val Acc 0.6702
+Epoch 12: Loss 4.3712 | Val Acc 0.6782
+Epoch 13: Loss 3.6892 | Val Acc 0.6901
+Epoch 14: Loss 3.2395 | Val Acc 0.6998
+Epoch 15: Loss 2.9777 | Val Acc 0.7031
+Epoch 16: Loss 2.8236 | Val Acc 0.6923
+Epoch 17: Loss 2.7498 | Val Acc 0.7034
+Epoch 18: Loss 2.7097 | Val Acc 0.7029
+Epoch 19: Loss 2.6893 | Val Acc 0.7164
+Epoch 20: Loss 2.6831 | Val Acc 0.7130
+Epoch 21: Loss 2.6772 | Val Acc 0.7132
+Epoch 22: Loss 2.6695 | Val Acc 0.7164
+Epoch 23: Loss 2.6651 | Val Acc 0.7298
+Epoch 24: Loss 2.6560 | Val Acc 0.7224
+Epoch 25: Loss 2.6479 | Val Acc 0.7295
+Epoch 26: Loss 2.6356 | Val Acc 0.7310
+Epoch 27: Loss 2.6354 | Val Acc 0.7312
+Epoch 28: Loss 2.6218 | Val Acc 0.7175
+Epoch 29: Loss 2.6125 | Val Acc 0.7342
+Epoch 30: Loss 2.6071 | Val Acc 0.7334
+Epoch 31: Loss 2.5948 | Val Acc 0.7383
+Epoch 32: Loss 2.5910 | Val Acc 0.7328
+Epoch 33: Loss 2.5900 | Val Acc 0.7397
+Epoch 34: Loss 2.5791 | Val Acc 0.7356
+Epoch 35: Loss 2.5758 | Val Acc 0.7419
+Epoch 36: Loss 2.5748 | Val Acc 0.7435
+Epoch 37: Loss 2.5704 | Val Acc 0.7471
+Epoch 38: Loss 2.5565 | Val Acc 0.7509
+Epoch 39: Loss 2.5462 | Val Acc 0.7500
+Epoch 40: Loss 2.5439 | Val Acc 0.7499
+Epoch 41: Loss 2.5447 | Val Acc 0.7461
+Epoch 42: Loss 2.5354 | Val Acc 0.7489
+Epoch 43: Loss 2.5286 | Val Acc 0.7495
+Epoch 44: Loss 2.5306 | Val Acc 0.7551
+Epoch 45: Loss 2.5132 | Val Acc 0.7533
+Epoch 46: Loss 2.5182 | Val Acc 0.7516
+Epoch 47: Loss 2.5053 | Val Acc 0.7567
+Epoch 48: Loss 2.5017 | Val Acc 0.7564
+Epoch 49: Loss 2.4967 | Val Acc 0.7544
+Epoch 50: Loss 2.4960 | Val Acc 0.7531
+Epoch 51: Loss 2.4811 | Val Acc 0.7559
+Epoch 52: Loss 2.4849 | Val Acc 0.7556
+Epoch 53: Loss 2.4775 | Val Acc 0.7575
+Epoch 54: Loss 2.4733 | Val Acc 0.7564
+Epoch 55: Loss 2.4722 | Val Acc 0.7520
+Epoch 56: Loss 2.4721 | Val Acc 0.7572
+Epoch 57: Loss 2.4637 | Val Acc 0.7563
+Epoch 58: Loss 2.4585 | Val Acc 0.7605
+Epoch 59: Loss 2.4490 | Val Acc 0.7603
+Epoch 60: Loss 2.4552 | Val Acc 0.7600
+Epoch 61: Loss 2.4489 | Val Acc 0.7580
+Epoch 62: Loss 2.4450 | Val Acc 0.7597
+Epoch 63: Loss 2.4390 | Val Acc 0.7607
+Epoch 64: Loss 2.4377 | Val Acc 0.7641
+Epoch 65: Loss 2.4326 | Val Acc 0.7673
+
+--- Run resumed from epoch 66 (swin_b, 102 classes) ---
+
+--- Run resumed from epoch 66 (swin_b, 102 classes) ---
+
+--- Run resumed from epoch 66 (swin_b, 102 classes) ---
+Epoch 66: Loss 2.4349 | Val Acc 0.7655 | AvgTri 0.0597
+Epoch 67: Loss 2.4348 | Val Acc 0.7668 | AvgTri 0.0570
+Epoch 68: Loss 2.4309 | Val Acc 0.7625 | AvgTri 0.0606
+Epoch 69: Loss 2.4349 | Val Acc 0.7631 | AvgTri 0.0574
+Epoch 70: Loss 2.4234 | Val Acc 0.7673 | AvgTri 0.0558
+Epoch 71: Loss 2.4285 | Val Acc 0.7628 | AvgTri 0.0543
+Epoch 72: Loss 2.4223 | Val Acc 0.7656 | AvgTri 0.0558
+Epoch 73: Loss 2.4221 | Val Acc 0.7651 | AvgTri 0.0537
+Epoch 74: Loss 2.4191 | Val Acc 0.7640 | AvgTri 0.0543
+Epoch 75: Loss 2.4223 | Val Acc 0.7627 | AvgTri 0.0536
+Epoch 76: Loss 2.4200 | Val Acc 0.7620 | AvgTri 0.0530
+Epoch 77: Loss 2.4209 | Val Acc 0.7636 | AvgTri 0.0516
+Epoch 78: Loss 2.4173 | Val Acc 0.7629 | AvgTri 0.0535
+Epoch 79: Loss 2.4179 | Val Acc 0.7632 | AvgTri 0.0542
+Epoch 80: Loss 2.4209 | Val Acc 0.7629 | AvgTri 0.0522
+
+--- Run resumed from epoch 1 (swin_b, 102 classes) ---
+Epoch 1: Loss 2.4230 | Val Acc 0.7640 | AvgTri 0.0403
+Epoch 2: Loss 2.4179 | Val Acc 0.7600 | AvgTri 0.0366
+Epoch 3: Loss 2.4325 | Val Acc 0.7605 | AvgTri 0.0454
+Epoch 4: Loss 2.4429 | Val Acc 0.7559 | AvgTri 0.0425
+Epoch 5: Loss 2.4571 | Val Acc 0.7551 | AvgTri 0.0468
+Epoch 6: Loss 2.4772 | Val Acc 0.7537 | AvgTri 0.0513
+Epoch 7: Loss 2.4932 | Val Acc 0.7516 | AvgTri 0.0537
+Epoch 8: Loss 2.4914 | Val Acc 0.7477 | AvgTri 0.0582
+Epoch 9: Loss 2.5088 | Val Acc 0.7451 | AvgTri 0.0649
+Epoch 10: Loss 2.5213 | Val Acc 0.7457 | AvgTri 0.0730
+Epoch 11: Loss 2.5417 | Val Acc 0.7396 | AvgTri 0.0739
+Epoch 12: Loss 2.5259 | Val Acc 0.7298 | AvgTri 0.0740
+Epoch 13: Loss 2.5337 | Val Acc 0.7417 | AvgTri 0.0748
+Epoch 14: Loss 2.5351 | Val Acc 0.7384 | AvgTri 0.0779
+Epoch 15: Loss 2.5298 | Val Acc 0.7364 | AvgTri 0.0724
+Epoch 16: Loss 2.5318 | Val Acc 0.7445 | AvgTri 0.0749
+Epoch 17: Loss 2.5276 | Val Acc 0.7484 | AvgTri 0.0726
+Epoch 18: Loss 2.5305 | Val Acc 0.7400 | AvgTri 0.0697
+Epoch 19: Loss 2.5320 | Val Acc 0.7449 | AvgTri 0.0714
+Epoch 20: Loss 2.5267 | Val Acc 0.7368 | AvgTri 0.0725
+Epoch 21: Loss 2.5291 | Val Acc 0.7429 | AvgTri 0.0703
+Epoch 22: Loss 2.5287 | Val Acc 0.7356 | AvgTri 0.0673
+Epoch 23: Loss 2.5246 | Val Acc 0.7368 | AvgTri 0.0663
+Epoch 24: Loss 2.5269 | Val Acc 0.7399 | AvgTri 0.0669
+Epoch 25: Loss 2.5179 | Val Acc 0.7441 | AvgTri 0.0638
+Epoch 26: Loss 2.5118 | Val Acc 0.7461 | AvgTri 0.0622
+Epoch 27: Loss 2.5062 | Val Acc 0.7489 | AvgTri 0.0636
+Epoch 28: Loss 2.5131 | Val Acc 0.7500 | AvgTri 0.0611
+Epoch 29: Loss 2.5053 | Val Acc 0.7431 | AvgTri 0.0599
+Epoch 30: Loss 2.4982 | Val Acc 0.7412 | AvgTri 0.0604
+Epoch 31: Loss 2.5002 | Val Acc 0.7405 | AvgTri 0.0614
+Epoch 32: Loss 2.4934 | Val Acc 0.7413 | AvgTri 0.0574
+Epoch 33: Loss 2.4825 | Val Acc 0.7487 | AvgTri 0.0576
+Epoch 34: Loss 2.4821 | Val Acc 0.7460 | AvgTri 0.0557
+Epoch 35: Loss 2.4775 | Val Acc 0.7483 | AvgTri 0.0550
+Epoch 36: Loss 2.4889 | Val Acc 0.7457 | AvgTri 0.0530
+Epoch 37: Loss 2.4774 | Val Acc 0.7449 | AvgTri 0.0504
+Epoch 38: Loss 2.4771 | Val Acc 0.7520 | AvgTri 0.0519
+Epoch 39: Loss 2.4675 | Val Acc 0.7516 | AvgTri 0.0484
+Epoch 40: Loss 2.4675 | Val Acc 0.7524 | AvgTri 0.0474
+Epoch 41: Loss 2.4582 | Val Acc 0.7509 | AvgTri 0.0466
+Epoch 42: Loss 2.4581 | Val Acc 0.7531 | AvgTri 0.0450
+Epoch 43: Loss 2.4512 | Val Acc 0.7491 | AvgTri 0.0455
+Epoch 44: Loss 2.4525 | Val Acc 0.7489 | AvgTri 0.0437
+Epoch 45: Loss 2.4439 | Val Acc 0.7493 | AvgTri 0.0423
+Epoch 46: Loss 2.4336 | Val Acc 0.7529 | AvgTri 0.0409
+Epoch 47: Loss 2.4409 | Val Acc 0.7515 | AvgTri 0.0391
+Epoch 48: Loss 2.4359 | Val Acc 0.7528 | AvgTri 0.0396
+Epoch 49: Loss 2.4276 | Val Acc 0.7531 | AvgTri 0.0392
+Epoch 50: Loss 2.4309 | Val Acc 0.7539 | AvgTri 0.0365
+Epoch 51: Loss 2.4213 | Val Acc 0.7527 | AvgTri 0.0330
+Epoch 52: Loss 2.4292 | Val Acc 0.7536 | AvgTri 0.0365
+Epoch 53: Loss 2.4135 | Val Acc 0.7577 | AvgTri 0.0316
+Epoch 54: Loss 2.4209 | Val Acc 0.7535 | AvgTri 0.0343
+Epoch 55: Loss 2.4158 | Val Acc 0.7579 | AvgTri 0.0329
+Epoch 56: Loss 2.4008 | Val Acc 0.7564 | AvgTri 0.0313
+Epoch 57: Loss 2.4071 | Val Acc 0.7595 | AvgTri 0.0308
+Epoch 58: Loss 2.4089 | Val Acc 0.7579 | AvgTri 0.0283
+Epoch 59: Loss 2.4013 | Val Acc 0.7597 | AvgTri 0.0289
+Epoch 60: Loss 2.3961 | Val Acc 0.7592 | AvgTri 0.0291
+Epoch 61: Loss 2.3929 | Val Acc 0.7584 | AvgTri 0.0263
+Epoch 62: Loss 2.3981 | Val Acc 0.7587 | AvgTri 0.0271
+Epoch 63: Loss 2.3887 | Val Acc 0.7613 | AvgTri 0.0255
+Epoch 64: Loss 2.3859 | Val Acc 0.7597 | AvgTri 0.0240
+Epoch 65: Loss 2.3804 | Val Acc 0.7569 | AvgTri 0.0261

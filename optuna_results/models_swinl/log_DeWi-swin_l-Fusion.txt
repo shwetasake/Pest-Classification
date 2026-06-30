@@ -1,0 +1,2 @@
+
+--- Swin-L run | 102 classes | lr=5e-05 | wd=0.001 | ls=0.15 | margin=0.2 | drop=0.2 | gent=0.05 ---
